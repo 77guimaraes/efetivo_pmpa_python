@@ -27,7 +27,7 @@ Conjunto de scripts em Python desenvolvidos para automatizar a extração, padro
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/77guimaraes/efetivo_pmpa_python.git](https://github.com/77guimaraes/efetivo_pmpa_python.git)
+   git clone https://github.com/77guimaraes/efetivo_pmpa_python.git
    cd efetivo_pmpa_python
    ```
 
