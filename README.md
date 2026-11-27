@@ -42,7 +42,7 @@ Conjunto de scripts em Python desenvolvidos para automatizar a extração, padro
 
 3. **Instale as dependências utilizadas nos scripts:**
    ```bash
-   pip install pandas openpyxl pdfplumber
+   pip install -r requirements.txt
    ```
    *(Instale eventuais bibliotecas adicionais importadas no topo de cada script, se necessário).*
 
