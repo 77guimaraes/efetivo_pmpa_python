@@ -6,7 +6,7 @@ import pdfplumber
 import pandas as pd
 
 # 1. Indique o caminho da pasta onde estão todos os PDFs
-pasta_pdfs = r"C:\Users\acspr\OneDrive\Documentos\EFETIVO PMPA 2026 (PDFs)"
+pasta_pdfs = "pdfs_entrada"  # Coloque os PDFs nesta pasta na raiz do projeto
 
 print("Iniciando leitura da pasta...")
 print("Caminho:", pasta_pdfs)
