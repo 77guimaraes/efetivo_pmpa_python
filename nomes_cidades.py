@@ -1,12 +1,12 @@
 import pandas as pd
 
-df = pd.read_excel("C:\\Users\\acspr\\PycharmProjects\\PythonExercicios\\ame_pa\\quantidade_pm_rr_max.xlsx")
+caminho_entrada = "dados_efetivo.xlsx"
+caminho_saida = "contagem_por_cidade.xlsx"
 
-#print(df.columns)
+df = pd.read_excel(caminho_entrada)
 
-pd.set_option('display.max_rows', None)
-#print(df["LOCALIDADE"].value_counts())
-
+pd.set_option("display.max_rows", None)
 resultado = df["CIDADES"].value_counts()
+
 print(resultado)
-resultado.to_excel("Associados_Que_Saíram_2025-2026.xlsx")
+resultado.to_excel(caminho_saida)
